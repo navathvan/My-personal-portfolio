@@ -46,7 +46,7 @@ body {
     width: 100%;
     color: #ffffff;
     background: #68768d;
-    border-radius: 30px;
+    border-radius: 15px;
     transition: background-color 0.5s ease, color 0.2s ease;
 }
 
@@ -205,7 +205,7 @@ body {
 }
 
 .card h4 {
-    font-size: large;
+    font-size: 20px;
     text-align: center;
     color: rgba(11, 4, 4, 0.15);
 }
@@ -216,14 +216,13 @@ body {
 }
 
 .card-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 1.5rem;
 }
 
 .card {
-    display: flex;
-    flex-direction: column;
     max-width: 1000px;
     padding: 2rem;
     box-shadow: 0 12px 18px rgba(0, 0, 0, 0.1);
@@ -259,41 +258,33 @@ body {
     box-shadow: 0 12px 18px rgba(0, 0, 0, 0.1);
 }
 
-.contact-icon a {
-    flex-wrap: wrap;
-    gap: 100px;
+.contact-card {
+    display: inline-block;
+    text-align: center;
+    justify-content: space-between;
 }
 
-.contact-icon img {
-    width: 40px;
-    height: 40px;
-    background: #f5f5f5;
-    padding: 15px;
-    border-radius: 25px;
-    transition: 0.3s;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-    justify-content: center;
+.con-card {
+    display: inline-block;
+    gap: 16px;
+    flex-direction: column;
     align-items: center;
-    gap: 25px;
+    justify-content: center;
+    padding: 20px;
+    margin: 10px;
+    background-color: #f5f5f5;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-.contact-icon {
-    text-decoration: none;
-    display: inline-flex;
-}
-
-.contact-icon img:hover {
+.con-card:hover {
     transform: translateY(-8px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 }
 
-@media (max-width: 600px) {
-
-    .card-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .card {
-        max-width: 100%;
-        flex-direction: column;
-    }
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1f2937;
+    color: #ffffff;
 }
