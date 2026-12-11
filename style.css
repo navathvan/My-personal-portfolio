@@ -11,10 +11,12 @@ body {
 }
 
 .navbar {
-    height: 100px;
     position: sticky;
+    padding: 15px 20px;
     top: 0;
     z-index: 100;
+    justify-content: center;
+    align-items: center;
     background: color-mix(in srgb, #1f2937 90%, transparent);
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
@@ -32,9 +34,7 @@ body {
     display: block;
     font-size: 20px;
     padding: 1.25rem 0.25rem;
-    border-color: #ffffff;
-    border-radius: 999px;
-    color: #5b6475;
+    color: #ffffff;
     text-decoration: none;
     font-weight: 500;
     transition: color 0.2s, border-color 0.2s;
@@ -43,16 +43,12 @@ body {
 }
 
 .navbar a:hover {
-    color: #fff;
-    border: 2px solid #3b82f6;
+    width: 100%;
+    color: #ffffff;
+    background: #68768d;
+    border-radius: 30px;
+    transition: background-color 0.5s ease, color 0.2s ease;
 }
-
-.navbar a:focus-visible {
-    color: #fff;
-    border: 2px solid #3b82f6;
-}
-
-
 
 #profile {
     text-align: center;
