@@ -5,10 +5,11 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Van Navath</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <script src="script" href="script.js"></script>
+    <script src="script.js"></script>
 </head>
 
 <body>
@@ -26,7 +27,11 @@
             <h1>Hello, Welcome to My Portfolio</h1>
             <img src="images/Van Navath.JPG" height="100" alt="Profile Picture">
             <h2>Van Navath</h2>
-            <h3>Computer Science Student</h3>
+            <h3>Computer Science Student</h3><br>
+            <div class="hero-actions">
+                <a class="btn-primary" href="#projects">See my projects</a>
+                <a class="btn-ghost" href="#contact">Get in touch</a>
+            </div>
         </section>
         <section id="about">
             <h3>About Me</h3>
@@ -60,7 +65,7 @@
                 <div class="skill">
                     <i class="devicon-css3-plain colored"></i>
                     <p>CSS</p>
-                    <small class="percent">50%</small>
+                    <small class="percent">70%</small>
                 </div>
 
                 <div class="skill">
@@ -78,7 +83,7 @@
                 <div class="skill">
                     <i class="devicon-github-original colored"></i>
                     <p>GitHub</p>
-                    <small class="percent">80%</small>
+                    <small class="percent">60%</small>
                 </div>
 
                 <div class="skill">
@@ -105,12 +110,14 @@
                     <img src="images/p1.png" alt="Project 1 Screenshot"><br>
                     <a href="https://github.com/navathvan/Youtube-Channel-Website" target="_blank">Channel Youtube
                         Website</a>
+                    <h5>Completed</h5>
                 </div>
 
                 <div class="card">
                     <h4>Project 2</h4>
                     <img src="images/p2.png" alt="Project 2 Screenshot"><br>
                     <a href="../Online Food Ordering System/food-ordering.html">Online Food Ordering System</a>
+                    <h5>Developing</h5>
                 </div>
 
                 <div class="card">
@@ -118,6 +125,7 @@
                     <img src="images/p3.png" alt="Project 3 Screenshot"><br>
                     <a href="https://github.com/navathvan/Library-Management-System" target="_blank">Java Library
                         Management System</a>
+                    <h5>Completed</h5>
                 </div>
 
             </div>
@@ -149,6 +157,8 @@
             </div>
 
         </section>
+
+        <button id="theme-toggle" type="button"><i class="fa-solid fa-moon"></i></button>
     </main>
     <footer>
         <p>&copy; 2026 Van Navath. All rights reserved.</p>
