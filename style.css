@@ -118,7 +118,7 @@ body {
     width: 200px;
     height: 200px;
     border-radius: 50%;
-    border: 5px groove var(--primary-color);
+    border: 5px solid var(--primary-color);
     object-fit: cover;
     margin-bottom: 20px;
     box-shadow: 10px 50px 60px var(--shadow);
